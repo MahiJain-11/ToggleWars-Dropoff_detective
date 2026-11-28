@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>🛍️ ShopEase</h2>
+        <a href="index.html">Continue Shopping</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <h1>Complete Your Order</h1>
+        <p class="checkout-subtitle">Enter your details to continue.</p>
+
+        <div class="checkout-layout">
+
+            <form id="checkoutForm" class="checkout-form">
+
+                <h2>Personal Details</h2>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+
+                <label>Phone Number</label>
+                <input type="tel" placeholder="Enter phone number" required>
+
+                <h2>Delivery Details</h2>
+
+                <label>Address</label>
+                <input type="text" placeholder="Enter your address" required>
+
+                <label>City</label>
+                <input type="text" placeholder="Enter your city" required>
+
+                <label>Pincode</label>
+                <input type="text" placeholder="Enter pincode" required>
+
+                <button type="submit">Continue to Payment →</button>
+
+            </form>
+
+            <div class="order-summary">
+                <h2>Order Summary</h2>
+
+                <div class="summary-product">
+                    <span>🎧 Wireless Headphones</span>
+                    <span>₹1,999</span>
+                </div>
+
+                <hr>
+
+                <div class="summary-total">
+                    <strong>Total</strong>
+                    <strong>₹1,999</strong>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="variation-label">Checkout Variation A</p>
+
+    </main>
+
+    <script src="js/checkout.js"></script>
+
+</body>
+</html>

@@ -1,6 +1,6 @@
-
 const checkoutBtn = document.getElementById("checkoutBtn");
 
-checkoutBtn.addEventListener("click", function () {
-    alert("Checkout experiment coming soon!");
+checkoutBtn.addEventListener("click", function() {
+    window.location.href = "checkout-a.html";
 });
+
