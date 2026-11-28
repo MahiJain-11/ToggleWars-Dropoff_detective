@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guided Checkout | ShopEase</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <h2>🛍️ ShopEase</h2>
+        <a href="index.html">Continue Shopping</a>
+    </header>
+
+    <main class="checkout-container">
+
+        <h1>Complete Your Order</h1>
+        <p class="checkout-subtitle">
+            A simple, guided checkout experience.
+        </p>
+
+        <div class="step-indicator">
+            <div class="step active" id="indicator1">1. Personal</div>
+            <div class="step" id="indicator2">2. Delivery</div>
+            <div class="step" id="indicator3">3. Review</div>
+        </div>
+
+        <form id="guidedCheckoutForm" class="checkout-form">
+
+            <!-- STEP 1 -->
+            <section class="checkout-step active" id="step1">
+
+                <h2>Personal Information</h2>
+                <p>First, tell us a little about yourself.</p>
+
+                <label>Full Name</label>
+                <input type="text" id="name"
+                    placeholder="Enter your name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="email"
+                    placeholder="Enter your email" required>
+
+                <button type="button" id="next1">
+                    Continue to Delivery →
+                </button>
+
+            </section>
+
+            <!-- STEP 2 -->
+            <section class="checkout-step" id="step2">
+
+                <h2>Delivery Information</h2>
+                <p>Where should we deliver your order?</p>
+
+                <label>Phone Number</label>
+                <input type="tel" id="phone"
+                    placeholder="Enter phone number" required>
+
+                <label>Address</label>
+                <input type="text" id="address"
+                    placeholder="Enter your address" required>
+
+                <label>City</label>
+                <input type="text" id="city"
+                    placeholder="Enter your city" required>
+
+                <label>Pincode</label>
+                <input type="text" id="pincode"
+                    placeholder="Enter pincode"
+                    pattern="[0-9]{6}" required>
+
+                <button type="button" id="back2">
+                    ← Back
+                </button>
+
+                <button type="button" id="next2">
+                    Review Order →
+                </button>
+
+            </section>
+
+            <!-- STEP 3 -->
+            <section class="checkout-step" id="step3">
+
+                <h2>Review Your Order</h2>
+
+                <div class="order-summary">
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-product">
+                        <span>🎧 Wireless Headphones</span>
+                        <span>₹1,999</span>
+                    </div>
+
+                    <hr>
+
+                    <div class="summary-total">
+                        <strong>Total</strong>
+                        <strong>₹1,999</strong>
+                    </div>
+                </div>
+
+                <p>Please check your details before continuing.</p>
+
+                <button type="button" id="back3">
+                    ← Back
+                </button>
+
+                <button type="submit">
+                    Complete Demo Order
+                </button>
+
+            </section>
+
+        </form>
+
+        <p class="variation-label">
+            Checkout Variation B | Step-by-Step
+        </p>
+
+    </main>
+
+    <script src="js/checkout-b.js"></script>
+
+</body>
+</html>

@@ -136,3 +136,60 @@ footer {
         font-size: 30px;
     }
 }
+
+/* Guided Checkout - Variation B */
+
+.step-indicator {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 30px 0;
+    flex-wrap: wrap;
+}
+
+.step {
+    padding: 12px 20px;
+    border-radius: 25px;
+    background: #e2e8f0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.step.active {
+    background: #2563eb;
+    color: white;
+}
+
+.checkout-step {
+    display: none;
+}
+
+.checkout-step.active {
+    display: block;
+}
+
+.checkout-step h2 {
+    margin-bottom: 12px;
+}
+
+.checkout-step p {
+    color: #64748b;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+.checkout-step button {
+    margin-right: 10px;
+}
+
+.checkout-step button[type="button"]:first-of-type {
+    background: #64748b;
+}
+
+.checkout-step button[type="button"]:last-of-type {
+    background: #2563eb;
+}
+
+#step3 .order-summary {
+    margin: 25px 0;
+}
