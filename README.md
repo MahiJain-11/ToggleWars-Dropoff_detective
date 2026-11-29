@@ -8,6 +8,9 @@ A full-stack e-commerce storefront and A/B experimentation platform comparing **
 ## Checkout B
 ![alt text](image-1.png)
 ---
+### Demo
+https://drive.google.com/file/d/1lre_D0BtdxXjkCEzX59XjEEgZEgnS2Yj/view?usp=sharing
+---
 
 ## Documentation Index
 
