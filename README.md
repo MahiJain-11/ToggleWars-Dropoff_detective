@@ -3,6 +3,11 @@
 A full-stack e-commerce storefront and A/B experimentation platform comparing **Checkout A (Traditional Single-Page Checkout)** against **Checkout B (Guided Three-Step Checkout)** using **Flagsmith**, **Supabase PostgreSQL**, **Express.js**, **React + Vite**, and **Chart.js**.
 
 ---
+## Checkout A
+![alt text](image.png)
+## Checkout B
+![alt text](image-1.png)
+---
 
 ## Documentation Index
 
