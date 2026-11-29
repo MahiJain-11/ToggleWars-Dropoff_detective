@@ -1,0 +1,147 @@
+-- ============================================================================
+-- 001_products_seed.sql
+-- Realistic storefront products shared identically across Checkout A & B
+-- ============================================================================
+
+INSERT INTO public.products (
+  id, slug, name, short_description, description, category,
+  price_cents, currency, image_url, gallery_urls, stock_quantity, rating, is_featured, is_active
+)
+VALUES
+  (
+    '11111111-1111-4111-8111-111111111101',
+    'aether-anc-headphones',
+    'Aether Pro ANC Headphones',
+    'Studio-grade wireless over-ear headphones with 42-hour battery and adaptive noise cancellation.',
+    'Engineered with custom 40mm beryllium drivers, hybrid active noise cancellation, multipoint Bluetooth 5.4, and memory-foam protein leather ear cushions for all-day focus.',
+    'Audio',
+    1299900,
+    'INR',
+    '/images/products/headphones.svg',
+    '["/images/products/headphones.svg"]'::jsonb,
+    45,
+    4.8,
+    true,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111102',
+    'lumina-mechanical-keyboard',
+    'Lumina 75% Mechanical Keyboard',
+    'Hot-swappable aluminum wireless keyboard with tactile switches and PBT keycaps.',
+    'CNC-machined anodized aluminum frame with gasket-mounted acoustics, pre-lubed tactile switches, tri-mode connectivity (USB-C, 2.4GHz, Bluetooth), and subtle warm backlighting.',
+    'Workspace',
+    849900,
+    'INR',
+    '/images/products/keyboard.svg',
+    '["/images/products/keyboard.svg"]'::jsonb,
+    60,
+    4.7,
+    true,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111103',
+    'chrono-minimal-smartwatch',
+    'Chrono S2 Minimalist Watch',
+    'AMOLED fitness & notification timepiece with sapphire glass and 14-day battery.',
+    'Crafted in brushed titanium with sapphire crystal glass, continuous heart-rate & SpO2 tracking, 5ATM water resistance, and fast magnetic charging.',
+    'Wearables',
+    1099900,
+    'INR',
+    '/images/products/watch.svg',
+    '["/images/products/watch.svg"]'::jsonb,
+    35,
+    4.6,
+    true,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111104',
+    'nordic-desk-lamp',
+    'Solis Architect Desk Lamp',
+    'Stepless dimming CRI 97+ LED task lamp with wireless Qi charging base.',
+    'Balanced aluminum cantilever arm with auto-dimming ambient sensor, flicker-free warm-to-daylight spectrum (2700K–5500K), and integrated 15W wireless charging pad.',
+    'Workspace',
+    459900,
+    'INR',
+    '/images/products/lamp.svg',
+    '["/images/products/lamp.svg"]'::jsonb,
+    80,
+    4.9,
+    true,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111105',
+    'nomad-tech-backpack',
+    'Velo Weatherproof Tech Pack',
+    '22L recycled ballistic nylon laptop backpack with magnetic quick-access pockets.',
+    'Designed for daily commuters and remote builders: padded 16-inch laptop sleeve, YKK AquaGuard zippers, luggage pass-through, and breathable contoured back panel.',
+    'Carry',
+    599900,
+    'INR',
+    '/images/products/backpack.svg',
+    '["/images/products/backpack.svg"]'::jsonb,
+    55,
+    4.7,
+    false,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111106',
+    'precision-ergo-mouse',
+    'Orbit Precision Wireless Mouse',
+    '8000 DPI dark-field sensor mouse with electromagnetic free-spin scroll wheel.',
+    'Sculpted ergonomic silhouette for right-handed comfort, whisper-quiet microswitches, multi-host switching for 3 devices, and USB-C quick charge.',
+    'Workspace',
+    429900,
+    'INR',
+    '/images/products/mouse.svg',
+    '["/images/products/mouse.svg"]'::jsonb,
+    90,
+    4.6,
+    false,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111107',
+    'terra-insulated-tumbler',
+    'Terra Ceramic-Lined Tumbler',
+    '500ml double-wall vacuum insulated travel mug with pure ceramic interior.',
+    'Keeps coffee hot for 8 hours or cold for 18 hours without metallic aftertaste thanks to an ultra-thin ceramic inner coating and leak-proof twist lid.',
+    'Lifestyle',
+    189900,
+    'INR',
+    '/images/products/tumbler.svg',
+    '["/images/products/tumbler.svg"]'::jsonb,
+    120,
+    4.8,
+    false,
+    true
+  ),
+  (
+    '11111111-1111-4111-8111-111111111108',
+    'pulse-portable-speaker',
+    'Pulse 360 Portable Speaker',
+    'IP67 waterproof spatial Bluetooth speaker with 20-hour playback.',
+    'Dual passive bass radiators wrapped in acoustic woven fabric deliver balanced 360-degree sound indoors and outdoors.',
+    'Audio',
+    649900,
+    'INR',
+    '/images/products/speaker.svg',
+    '["/images/products/speaker.svg"]'::jsonb,
+    50,
+    4.5,
+    false,
+    true
+  )
+ON CONFLICT (slug) DO UPDATE SET
+  name = EXCLUDED.name,
+  short_description = EXCLUDED.short_description,
+  description = EXCLUDED.description,
+  category = EXCLUDED.category,
+  price_cents = EXCLUDED.price_cents,
+  image_url = EXCLUDED.image_url,
+  is_featured = EXCLUDED.is_featured,
+  is_active = EXCLUDED.is_active;
